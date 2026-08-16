@@ -10,11 +10,11 @@ The project focuses on answering **business-driven questions rather than simply 
 
 ## 📊 Dashboard Preview
 
-![Hospital Performance & Patient Insights Dashboard](Dashboard_preview.png)
+![Hospital Performance & Patient Insights Dashboard](./Dashboard_preview.png)
 
 ---
 
-## 🎯 Project Overview
+## 🎯 Project Objective
 
 Healthcare organizations generate large volumes of operational and patient data, but raw data alone does not provide meaningful business value.
 
@@ -38,40 +38,44 @@ The dashboard was designed with a **decision-support perspective**, connecting o
 The analysis was structured around the following business questions:
 
 ### 1. Patient Demand
+
 **How does patient volume change over time?**
 
-This helps identify changes in hospital demand and potential periods requiring closer capacity planning.
+Helps identify changes in hospital demand and periods requiring closer capacity planning.
 
 ### 2. Department Workload
+
 **Which departments handle the highest number of patients?**
 
-This provides visibility into departmental workload and helps identify high-demand areas.
+Provides visibility into departmental workload and highlights high-demand areas.
 
 ### 3. Financial Impact
+
 **Which departments contribute most to total treatment costs?**
 
-This helps management understand where healthcare expenditure is concentrated.
+Helps management understand where healthcare expenditure is concentrated.
 
 ### 4. Admission Patterns
+
 **What proportion of patients are admitted through OPD, Emergency, and Planned admissions?**
 
-This provides insight into the composition of hospital workload.
+Provides insight into the composition of hospital workload.
 
 ### 5. Patient Outcomes
+
 **Which departments have comparatively higher 30-day readmission rates?**
 
-This helps identify departments that may require further investigation into patient outcomes and post-discharge processes.
+Helps identify departments that may require further investigation into patient outcomes and post-discharge processes.
 
 ### 6. Cost Intensity
+
 **Which departments have higher average treatment costs per patient?**
 
-This separates the effect of patient volume from per-patient treatment cost and provides a deeper view of financial impact.
+Separates the effect of patient volume from per-patient treatment cost and provides a deeper view of financial impact.
 
 ---
 
 # 📌 Key Performance Indicators
-
-The dashboard tracks five primary KPIs:
 
 | KPI | Overall Result | Business Purpose |
 |---|---:|---|
@@ -94,9 +98,9 @@ The dashboard contains six business-focused visualizations.
 **Business Question:**  
 How does patient demand change month-over-month?
 
-This visualization provides a time-based view of patient volume across the analysis period from **January 2025 to June 2026**.
+Provides a time-based view of patient volume across **January 2025 to June 2026**.
 
-**Business Impact:**
+### Business Impact
 
 - Helps identify demand patterns
 - Supports capacity planning
@@ -114,7 +118,7 @@ Which departments handle the highest patient workload?
 
 **General Medicine recorded the highest patient volume with 1,556 patients**, representing approximately **22.2% of all patient records**.
 
-**Business Impact:**
+### Business Impact
 
 High-volume departments can be prioritized for further analysis of:
 
@@ -123,7 +127,7 @@ High-volume departments can be prioritized for further analysis of:
 - Patient flow
 - Resource allocation
 
-Patient volume alone is not treated as evidence of under-capacity; it is used as a signal for deeper operational analysis.
+Patient volume is treated as an indicator for further investigation rather than proof of operational inefficiency.
 
 ---
 
@@ -136,19 +140,19 @@ Which departments have the greatest total financial impact?
 
 **Cardiology recorded the highest total treatment cost at approximately ₹5.89 Cr**, followed by Orthopedics at approximately ₹5.23 Cr.
 
-An important observation is that Cardiology handled fewer patients than General Medicine but generated substantially higher total treatment costs.
+Cardiology handled fewer patients than General Medicine but generated substantially higher total treatment costs.
 
-**Business Impact:**
+### Business Impact
 
 This highlights departments that may warrant deeper financial analysis, including:
 
 - Treatment intensity
-- Case mix
+- Patient case mix
 - High-cost procedures
 - Resource utilization
 - Cost structure
 
-The dashboard does not assume that higher cost means inefficiency; rather, it identifies areas for further investigation.
+Higher cost is not automatically interpreted as inefficiency; it identifies an area for further investigation.
 
 ---
 
@@ -167,9 +171,9 @@ What type of admissions contribute to overall hospital workload?
 
 OPD represents the largest admission category at **40%**, while Emergency admissions account for a substantial **31%** of patient volume.
 
-**Business Impact:**
+### Business Impact
 
-The significant emergency share indicates that emergency services represent an important component of hospital workload and may require further capacity and operational analysis.
+The emergency share indicates that emergency services represent an important component of hospital workload and may require further capacity and operational analysis.
 
 ---
 
@@ -182,14 +186,16 @@ Which departments have comparatively higher readmission rates?
 
 **Pediatrics recorded the highest readmission rate at 8.43%**, compared with the overall hospital rate of **6.91%**.
 
-Other departments above the overall rate include:
+Departments above the overall rate include:
 
-- Pediatrics — **8.43%**
-- Neurology — **7.74%**
-- Orthopedics — **7.18%**
-- General Medicine — **7.07%**
+| Department | Readmission Rate |
+|---|---:|
+| Pediatrics | **8.43%** |
+| Neurology | **7.74%** |
+| Orthopedics | **7.18%** |
+| General Medicine | **7.07%** |
 
-**Business Impact:**
+### Business Impact
 
 These results can help prioritize departments for deeper investigation into:
 
@@ -215,21 +221,13 @@ This visualization combines:
 
 ### Key Findings
 
-**General Medicine**
-- 1,556 patients
-- ₹26,451 average treatment cost
-
-**Cardiology**
-- 1,147 patients
-- ₹51,366 average treatment cost
-
-**Neurology**
-- 762 patients
-- ₹51,983 average treatment cost
+| Department | Patients | Average Treatment Cost |
+|---|---:|---:|
+| General Medicine | **1,556** | **₹26,451** |
+| Cardiology | **1,147** | **₹51,366** |
+| Neurology | **762** | **₹51,983** |
 
 ### Business Impact
-
-The analysis demonstrates that:
 
 > **High patient volume does not necessarily translate into high treatment cost per patient.**
 
@@ -246,11 +244,11 @@ This provides a more meaningful perspective than analyzing total treatment cost 
 
 # 🎛️ Interactive Dashboard Features
 
-The dashboard was designed to allow users to move from high-level performance monitoring to focused segment analysis.
+The dashboard allows users to move from high-level performance monitoring to focused segment analysis.
 
 ### Department Slicer
 
-Users can filter the dashboard by department, such as:
+Users can filter by:
 
 - Cardiology
 - Dermatology
@@ -275,19 +273,25 @@ The dashboard supports time-based filtering across:
 
 **January 2025 – June 2026**
 
-Users can select specific months or periods and dynamically analyze the corresponding hospital performance.
-
 ### Dynamic KPI Cards
 
 The KPI cards update based on selected dashboard filters, allowing users to analyze specific segments rather than relying only on overall hospital metrics.
+
+For example:
+
+**Department = Cardiology**  
+**Admission Type = Emergency**  
+**Period = Selected Months**
+
+The dashboard updates to show the corresponding performance for that segment.
 
 ---
 
 # 🧹 Data Quality & Validation
 
-Before performing the analysis, the dataset was reviewed for key data-quality issues.
+Before analysis, the dataset was reviewed for key data-quality issues.
 
-The validation process included checks for:
+Validation included checks for:
 
 - Total record count
 - Patient ID completeness
@@ -307,24 +311,18 @@ The validation process included checks for:
 
 ### Validation Result
 
-The dataset contained:
-
-**7,000 patient records**
-
-Key validation checks were performed before building the analytical layer to improve confidence in the dashboard outputs.
+The dataset contained **7,000 patient records**, and key validation checks were completed before building the analytical layer to improve confidence in dashboard outputs.
 
 ---
 
-# 🔄 Analytical Workflow
+# 🔄 End-to-End Analytical Workflow
 
-The project followed a structured analytics workflow:
-
-text
+```text
 Raw Healthcare Data
         ↓
 Data Import
         ↓
-Data Quality & Validation
+Data Cleaning & Validation
         ↓
 Business Question Definition
         ↓
@@ -340,4 +338,149 @@ Dashboard Design
         ↓
 Business Insights
         ↓
-Decision-Support Dashboard
+Decision Support
+
+##🧮 Analytical Approach
+Patient Volume
+
+Patient records were counted to measure demand and departmental workload.
+
+Total Treatment Cost
+
+Treatment costs were aggregated to identify overall and department-level financial impact.
+
+Average Treatment Cost
+
+Average treatment cost was used to measure per-patient financial impact, allowing comparison beyond total cost.
+
+Average Length of Stay
+
+Average LOS was used to understand typical patient stay duration.
+
+Readmission Rate
+
+Readmission_Flag was analyzed using its average value:
+
+1 = Readmitted
+0 = Not Readmitted
+
+Therefore:
+
+Average Readmission Flag = Readmission Rate
+
+💼 Business Impact
+
+The dashboard brings together three major decision areas:
+
+🏥 Operational Performance
+Patient demand
+Department workload
+Admission mix
+Length of stay
+💰 Financial Performance
+Total treatment expenditure
+Department-level treatment cost
+Average treatment cost
+❤️ Patient Outcomes
+Readmission rate
+Department-level outcome comparison
+
+The dashboard helps stakeholders identify where workload is concentrated, where financial impact is highest, and where patient outcomes may require deeper investigation.
+
+This enables a more structured approach to operational, financial, and patient-outcome discussions.
+
+🛠️ Tools & Technologies
+Tools
+Microsoft Excel
+Excel Features
+Excel Tables
+PivotTables
+PivotCharts
+Slicers
+Timelines
+Dynamic KPI Cards
+Custom Number Formatting
+Conditional Formatting
+Data Validation
+Analytics Skills
+Data Cleaning
+Data Quality Validation
+Exploratory Data Analysis
+KPI Development
+Business Question Formulation
+Business Analysis
+Data Visualization
+Dashboard Development
+Insight Generation
+Decision-Support Reporting
+
+📂 Project Structure
+hospital-performance-patient-insights/
+│
+├── Hospital_Performance_Patient_Insights.xlsx
+├── Dashboard_preview.png
+├── README.md
+│
+└── screenshots/
+    ├── dashboard.png
+    ├── interactive-filters.png
+    └── analysis.png
+#📥 Project Files
+### 📊 Interactive Excel Dashboard
+
+[**Download / Open the Excel Workbook**](./Hospital_Performance_Patient_Insights.xlsx)
+
+The workbook contains:
+
+Raw healthcare data
+Data validation
+Analytical calculations
+PivotTables
+KPI analysis
+PivotCharts
+Interactive slicers
+Admission date timeline
+Final dashboard
+🖼️ Dashboard Preview
+
+[**View Dashboard Preview**](./Dashboard_preview.png)
+View Dashboard Preview
+
+📸 Supporting Screenshots
+
+View Project Screenshots
+
+🎓 Skills Demonstrated
+
+This project demonstrates practical ability in:
+
+Healthcare Analytics
+Business Intelligence
+Data Cleaning & Validation
+KPI Development
+Exploratory Data Analysis
+Operational Analytics
+Financial Analysis
+Patient Outcome Analysis
+Data Visualization
+Interactive Dashboard Development
+Business Insight Generation
+Data-Driven Decision Support
+🚀 Key Takeaway
+
+This project demonstrates the complete analytics lifecycle:
+
+Raw Data → Data Quality → Business Questions → KPIs → Analysis → Visualization → Insights → Decision Support
+
+The goal was not simply to create an Excel dashboard, but to demonstrate how raw healthcare data can be transformed into a structured, interactive analytical solution that supports operational, financial, and patient-outcome decision-making.
+
+👤 Project Information
+Category	Details
+Project Type	Healthcare Analytics / Business Intelligence
+Domain	Healthcare
+Dataset Size	7,000 patient records
+Analysis Period	January 2025 – June 2026
+Primary Tool	Microsoft Excel
+⭐ Portfolio Project
+
+Built as a practical demonstration of Data Analytics, Business Intelligence, and Interactive Dashboard Development using Microsoft Excel.
